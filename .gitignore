@@ -1,4 +1,8 @@
 # Byte-compiled / optimized / DLL files
+data/
+.env
+*.parquet
+.venv/
 __pycache__/
 *.py[codz]
 *$py.class
